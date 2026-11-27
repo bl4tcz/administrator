@@ -86,7 +86,7 @@ More detail on the client architecture: [`docs/arquitecture/client.md`](docs/arq
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/eynort/administrator.git
+git clone https://github.com/bl4tcz/administrator.git
 cd administrator
 
 # client dependencies

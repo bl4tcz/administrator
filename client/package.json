@@ -3,7 +3,7 @@
 	"version": "0.0.1",
 	"title": "Administrator",
 	"description": "",
-	"license": "ISC",
+	"license": "MIT",
 	"layout": "auth-layout",
 	"template": "template/template.json",
 	"languages": {

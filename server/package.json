@@ -3,7 +3,7 @@
 	"version": "0.0.1",
 	"title": "",
 	"description": "",
-	"license": "ISC",
+	"license": "MIT",
 	"languages": {
 		"default": "en",
 		"supported": [
